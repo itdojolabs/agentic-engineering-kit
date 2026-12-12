@@ -1,7 +1,7 @@
 ---
 name: implementer
 description: Builds one ticket test-first and touches only the paths that ticket names. Use for a single ticket from tickets/.
-tools: Edit, Write, Read, Bash(uv run pytest:*), Bash(git add:*), Bash(git commit:*)
+tools: Edit, Write, Read, StructuredOutput, Bash(uv run pytest:*), Bash(git add:*), Bash(git commit:*)
 model: sonnet
 ---
 
